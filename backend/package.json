@@ -3,6 +3,13 @@
   "module": "index.ts",
   "type": "module",
   "private": true,
+  "scripts": {
+    "dev": "bun --watch index.ts",
+    "start": "bun index.ts",
+    "cli": "bun cli.ts",
+    "test": "bun test",
+    "typecheck": "tsc --noEmit"
+  },
   "devDependencies": {
     "@types/bun": "latest",
     "@types/express": "^5.0.6"
@@ -11,6 +18,8 @@
     "typescript": "^5"
   },
   "dependencies": {
-    "express": "^5.2.1"
+    "cheerio": "^1.2.0",
+    "express": "^5.2.1",
+    "kokoro-js": "^1.2.1"
   }
 }
