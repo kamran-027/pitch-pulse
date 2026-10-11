@@ -1,0 +1,13 @@
+{
+  "name": "pitch-pulse",
+  "private": true,
+  "type": "module",
+  "workspaces": ["backend", "frontend"],
+  "scripts": {
+    "dev": "bun run --filter '*' dev",
+    "build": "bun run --filter frontend build",
+    "start": "bun run build && bun run --filter backend start",
+    "test": "bun run --filter backend test",
+    "typecheck": "bun run --filter '*' typecheck"
+  }
+}
